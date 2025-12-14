@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="uk">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Задоволення від кожного шматочка</title>
+  <link rel="stylesheet" href="lb7-8_Rolduhin.css">
+</head>
+
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand__logo" aria-hidden="true">🍰</div>
+      <div class="brand__text">
+        <h1 class="brand__title">Задоволення від кожного шматочка</h1>
+        <p class="brand__subtitle">Інтерактивна галерея рецептів кондитерських виробів</p>
+      </div>
+    </div>
+  </header>
+
+  <main class="layout">
+
+    <input class="sr" type="radio" name="type" id="f-all" checked />
+    <input class="sr" type="radio" name="type" id="f-cake" />
+    <input class="sr" type="radio" name="type" id="f-cookie" />
+    <input class="sr" type="radio" name="type" id="f-dessert" />
+    <input class="sr" type="radio" name="type" id="f-tart" />
+
+    <aside class="filters">
+      <div class="filters__box">
+        <h2 class="filters__title">Фільтри</h2>
+
+        <section class="filters__section">
+          <h3 class="filters__h">Калорійність</h3>
+          <div class="calories">
+            <div class="calories__row">
+              <label class="calories__label" for="cmin">Від</label>
+              <input id="cmin" class="calories__input" type="number" placeholder="150" />
+              <span class="calories__unit">ккал</span>
+            </div>
+            <div class="calories__row">
+              <label class="calories__label" for="cmax">До</label>
+              <input id="cmax" class="calories__input" type="number" placeholder="550" />
+              <span class="calories__unit">ккал</span>
+            </div>
+            <button class="btn" type="button" aria-disabled="true">Застосувати</button>
+            <p class="hint">* Фільтр калорій — просто змакетовано (без JS).</p>
+          </div>
+        </section>
+
+        <section class="filters__section">
+          <h3 class="filters__h">Види виробів</h3>
+          <div class="type-pills">
+            <label class="pill" for="f-all">Усі</label>
+            <label class="pill" for="f-cake">Торти</label>
+            <label class="pill" for="f-cookie">Печиво</label>
+            <label class="pill" for="f-dessert">Десерти</label>
+            <label class="pill" for="f-tart">Тарти</label>
+          </div>
+          <p class="hint">* Обрати можна лише один варіант (radio).</p>
+        </section>
+      </div>
+    </aside>
+
+    <section class="content">
+      <div class="hero">
+        <h2 class="hero__title">Книга рецептів</h2>
+        <p class="hero__text">Обери улюблений смаколик — картки вирівняні та адаптивні для різних екранів.</p>
+      </div>
+
+      <section class="grid" aria-label="Галерея рецептів">
+
+        <article class="card" data-type="cake">
+          <div class="card__img">
+            <img alt="Шоколадний торт" src="images/Chocolate.jpg">
+          </div>
+
+          <div class="card__body">
+            <div class="card__top">
+              <h3 class="card__title">Шоколадний торт</h3>
+              <span class="badge">Торт</span>
+            </div>
+
+            <p class="card__desc">
+              Насичений шоколадний бісквіт, крем на какао та легка глазур.
+            </p>
+
+            <div class="card__meta">
+              <span>⏱ 60 хв</span>
+              <span>🔥 480 ккал</span>
+              <span>⭐ 4.8</span>
+            </div>
+
+            <div class="card__line" aria-hidden="true"></div>
+
+            <ul class="card__list">
+              <li>Борошно, какао, яйця</li>
+              <li>Молоко, цукор</li>
+              <li>Шоколад/глазур</li>
+            </ul>
+
+            <a class="card__link" href="#" aria-disabled="true">Відкрити рецепт</a>
+          </div>
+        </article>
+
+        <article class="card" data-type="cookie">
+          <div class="card__img">
+            <img alt="Вівсяне печиво" src="images/Cookie.jpg">
+          </div>
+
+          <div class="card__body">
+            <div class="card__top">
+              <h3 class="card__title">Вівсяне печиво</h3>
+              <span class="badge">Печиво</span>
+            </div>
+
+            <p class="card__desc">
+              Хрустке ззовні, м’яке всередині. Ідеально з чаєм або кавою.
+            </p>
+
+            <div class="card__meta">
+              <span>⏱ 25 хв</span>
+              <span>🔥 260 ккал</span>
+              <span>⭐ 4.6</span>
+            </div>
+
+            <div class="card__line" aria-hidden="true"></div>
+
+            <ul class="card__list">
+              <li>Вівсяні пластівці</li>
+              <li>Мед або цукор</li>
+              <li>Вершкове масло</li>
+            </ul>
+
+            <a class="card__link" href="#" aria-disabled="true">Відкрити рецепт</a>
+          </div>
+        </article>
+
+        <article class="card" data-type="dessert">
+          <div class="card__img">
+            <img alt="Чізкейк у склянці" src="images/Chizcake.webp">
+          </div>
+
+          <div class="card__body">
+            <div class="card__top">
+              <h3 class="card__title">Чізкейк у склянці</h3>
+              <span class="badge">Десерт</span>
+            </div>
+
+            <p class="card__desc">
+              Швидкий десерт без випікання: сирний крем + ягідний шар.
+            </p>
+
+            <div class="card__meta">
+              <span>⏱ 15 хв</span>
+              <span>🔥 340 ккал</span>
+              <span>⭐ 4.7</span>
+            </div>
+
+            <div class="card__line" aria-hidden="true"></div>
+
+            <ul class="card__list">
+              <li>Крем-сир</li>
+              <li>Печиво/крихта</li>
+              <li>Ягоди</li>
+            </ul>
+
+            <a class="card__link" href="#" aria-disabled="true">Відкрити рецепт</a>
+          </div>
+        </article>
+
+        <article class="card" data-type="tart">
+          <div class="card__img">
+            <img alt="Лимонний тарт" src="images/Limon.jpg">
+          </div>
+
+          <div class="card__body">
+            <div class="card__top">
+              <h3 class="card__title">Лимонний тарт</h3>
+              <span class="badge">Тарт</span>
+            </div>
+
+            <p class="card__desc">
+              Пісочна основа, лимонний курд і легка меренга зверху.
+            </p>
+
+            <div class="card__meta">
+              <span>⏱ 50 хв</span>
+              <span>🔥 420 ккал</span>
+              <span>⭐ 4.9</span>
+            </div>
+
+            <div class="card__line" aria-hidden="true"></div>
+
+            <ul class="card__list">
+              <li>Пісочне тісто</li>
+              <li>Лимон, яйця</li>
+              <li>Цукор, меренга</li>
+            </ul>
+
+            <a class="card__link" href="#" aria-disabled="true">Відкрити рецепт</a>
+          </div>
+        </article>
+
+        <article class="card" data-type="cake">
+          <div class="card__img">
+            <img alt="Морквяний торт" src="images/Carrot.jpg">
+          </div>
+
+          <div class="card__body">
+            <div class="card__top">
+              <h3 class="card__title">Морквяний торт</h3>
+              <span class="badge">Торт</span>
+            </div>
+
+            <p class="card__desc">
+              Пряний бісквіт з морквою, горіхами та ніжним кремом.
+            </p>
+
+            <div class="card__meta">
+              <span>⏱ 55 хв</span>
+              <span>🔥 410 ккал</span>
+              <span>⭐ 4.5</span>
+            </div>
+
+            <div class="card__line" aria-hidden="true"></div>
+
+            <ul class="card__list">
+              <li>Морква, борошно</li>
+              <li>Горіхи, кориця</li>
+              <li>Крем-сир</li>
+            </ul>
+
+            <a class="card__link" href="#" aria-disabled="true">Відкрити рецепт</a>
+          </div>
+        </article>
+
+        <article class="card" data-type="cookie">
+          <div class="card__img">
+            <img alt="Шоколадне печиво" src="images/Chocolate cookie.jpg">
+          </div>
+
+          <div class="card__body">
+            <div class="card__top">
+              <h3 class="card__title">Шоколадне печиво</h3>
+              <span class="badge">Печиво</span>
+            </div>
+
+            <p class="card__desc">
+              Класика з шматочками шоколаду. Швидко й дуже смачно.
+            </p>
+
+            <div class="card__meta">
+              <span>⏱ 20 хв</span>
+              <span>🔥 300 ккал</span>
+              <span>⭐ 4.4</span>
+            </div>
+
+            <div class="card__line" aria-hidden="true"></div>
+
+            <ul class="card__list">
+              <li>Какао, борошно</li>
+              <li>Шоколад</li>
+              <li>Масло, цукор</li>
+            </ul>
+
+            <a class="card__link" href="#" aria-disabled="true">Відкрити рецепт</a>
+          </div>
+        </article>
+
+      </section>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__a">
+      <div class="footer__title">Книга рецептів</div>
+      <div class="footer__text">© 2025 • “Задоволення від кожного шматочка”</div>
+    </div>
+
+    <div class="footer__b">
+      <a class="footer__link" href="#" aria-disabled="true">Контакти</a>
+      <a class="footer__link" href="#" aria-disabled="true">Про проєкт</a>
+      <a class="footer__link" href="#" aria-disabled="true">Політика</a>
+    </div>
+  </footer>
+</body>
+
+</html>
